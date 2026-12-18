@@ -1,0 +1,13 @@
+# Compiled C++ binaries and object files
+*.out
+*.o
+*.exe
+
+# Ignore extensionless Linux binaries inside subfolders (e.g., if VS Code outputs "selection_sort" with no extension)
+*/*
+!*/*.cpp
+!*/*.md
+!*/
+
+# VS Code local configuration
+.vscode/
